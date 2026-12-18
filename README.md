@@ -1,5 +1,7 @@
 # Hi, I'm Mustafa 👋
 
+![Profile views](https://komarev.com/ghpvc/?username=snmustafa&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)
+
 Software developer and graphic designer. I build web applications, e-commerce sites and WordPress solutions, make games with **Unity** and **C#**, and take web security seriously. I care about how things look as much as how they work.
 
 ### 🛠️ Tech & Tools
