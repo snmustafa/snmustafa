@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mustafa 👋
 
-<!--
-**snmustafa/snmustafa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer and graphic designer. I build games and interactive experiences with **Unity** and **C#**, and I care about how things look as much as how they work.
 
-Here are some ideas to get you started:
+### 🛠️ Tech & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+
+### 🚧 Currently working on
+
+**Building Simulator**: a building simulation game made with Unity (URP) and C#.
+
+### 📫 Contact
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustafagehan01@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/snmustafa01)
